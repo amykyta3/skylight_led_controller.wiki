@@ -1,0 +1,1 @@
+Page describing EEPROM contents
